@@ -1,0 +1,38 @@
+# Local configuration (paths of the data centre / your computer) - never commit
+config.do
+config.R
+
+# Data: microdata, intermediate data sets and external data are never part of the repository
+*.dta
+*.csv
+*.xlsx
+*.xls
+*.rds
+*.RData
+*.parquet
+*.fst
+*.zip
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+
+# Results and logs (results leave the data centre only after the release check)
+*.log
+*.smcl
+*.pdf
+*.png
+*.gph
+output*/
+Results/
+results/
+
+# R / Python / OS clutter
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/
+.DS_Store
+Thumbs.db
+~$*
