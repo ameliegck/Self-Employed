@@ -1,7 +1,6 @@
 # Child Penalties – code
 
-Code for the project on child penalties of self-employed and employed parents in Germany
-(project title: *Die Auswirkungen deutscher Steuer-, Gebühren- und Sozialversicherungssysteme auf das Verhalten der Steuerzahler*).
+Code for the project on child penalties of self-employed and employed parents in Germany.
 
 The repository has one pipeline per data source:
 
