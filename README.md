@@ -144,18 +144,6 @@ file (all for the release check).
   * BBSR Umsteigeschlüssel (Gemeinden and Kreise) and siedlungsstrukturelle Kreistypen 2018
   * BKG VG250 shapefiles, status 31.12.2020
 
----
-
-## Known issues (documented in the do-file headers)
-
-These are kept so that the results are reproduced:
-
-* `02`: `DMarried_pre2/1`, `DSingle_pre2/1` and `DMearnsmore` use `event_time == 8/9` before the
-  shift by +10.
-* `02`: `d_Fmainbusi` / `d_Fmainselfemp` (and male versions) are always 0; corrected in `02c`.
-* `03d` resets `d_Mmainlabor` / `d_Mmainentr` from `Mmainincome` (not done in `02`).
-* `01`: `bl` / `DWest` come from the AGS, which exists only from 2012; earlier years use the first
-  observed AGS.
 
 The pipeline has not yet been run end to end in this form. For a first run at the data centre, run the
 data preparation part alone (`PREP`, `SAMPLE`, `EXT`, `REGSAMPLE` = 1, everything else 0) and check the log.
