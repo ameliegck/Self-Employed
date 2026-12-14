@@ -144,6 +144,3 @@ file (all for the release check).
   * BBSR Umsteigeschlüssel (Gemeinden and Kreise) and siedlungsstrukturelle Kreistypen 2018
   * BKG VG250 shapefiles, status 31.12.2020
 
-
-The pipeline has not yet been run end to end in this form. For a first run at the data centre, run the
-data preparation part alone (`PREP`, `SAMPLE`, `EXT`, `REGSAMPLE` = 1, everything else 0) and check the log.
